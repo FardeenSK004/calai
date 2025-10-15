@@ -1,0 +1,45 @@
+# Python bytecode files
+__pycache__/
+*.py[cod]
+
+# Environment variables file
+.env
+
+# Flask instance folder
+instance/
+
+# Flask config file
+config.py
+
+# Database files
+*.db
+*.sqlite3
+
+# Uploaded files
+uploads/
+
+# .vscode folder (VS Code editor settings)
+.vscode/
+
+# macOS system files
+.DS_Store
+
+# Windows system files
+Thumbs.db
+
+# Log files
+*.log
+
+# Python virtual environments
+venv/
+env/
+*.egg-info/
+
+# JetBrains IDEs (e.g., PyCharm)
+.idea/
+
+# Pytest cache
+.cache/
+
+# Mypy
+.mypy_cache/
